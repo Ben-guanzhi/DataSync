@@ -17,7 +17,7 @@ jobs:
         run: npm install --no-audit --no-fund
       - name: audit
         run: npm audit --audit-level=high || true
-      - name: build（入口加载冒烟）
-        run: node --check index.js
+      - name: build
+        run: npm run build
       - name: test
         run: npm test
